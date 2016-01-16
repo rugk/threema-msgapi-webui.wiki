@@ -1,0 +1,1 @@
+As the PHP SDK uses a git submodule and it is included via Composer here you may have issues as Composer does not clone the git submodule. There are [several ways](https://stackoverflow.com/questions/18100420/how-do-i-use-a-git-submodule-with-a-composer-loaded-library#answer-18130386) how you can solve this.
